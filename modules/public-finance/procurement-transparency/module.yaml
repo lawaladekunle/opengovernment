@@ -1,0 +1,102 @@
+id: procurement-transparency
+name: Open Contracting & Procurement Transparency Framework
+domain: public-finance
+maturity: incubating
+evidence_grade: B
+
+problem_statement: >
+  Public procurement is typically 15–30% of government spending and the single
+  largest corruption surface in most states. Opacity in tendering, award, and
+  contract-variation stages enables bid-rigging, phantom vendors, and inflated
+  pricing. This module establishes end-to-end disclosure of the contracting
+  cycle on an open data standard, an independent complaints mechanism, and
+  red-flag monitoring — a design with implementations across multiple regions
+  and income levels.
+
+preconditions:
+  state_capacity: tier-2
+  political: >
+    Requires executive or finance-ministry sponsorship able to survive ~18
+    months, because measurable savings lag disclosure by 1–2 budget cycles.
+    Highly vulnerable to quiet strangulation: the system stays legally alive
+    while agencies stop publishing. The base design therefore makes
+    non-publication itself a procurement-law violation with personal liability
+    for accounting officers.
+  fiscal: >
+    Platform + secretariat: roughly USD 0.5–3M setup, 0.3–1M/year operating
+    at national scale (varies with build-vs-adapt choice; open-source
+    implementations exist). Typically self-funding within 2–3 years via
+    price-savings if enforcement is real.
+  legal_system: [common-law, civil-law, mixed]
+
+components:
+  - path: legal/model-law.md
+    kind: model-law
+  - path: institutional-design.md
+    kind: institutional-design
+  - path: implementation/sequencing.md
+    kind: implementation-plan
+  - path: evidence/implementations.yaml
+    kind: evidence
+  - path: evidence/failure-modes.md
+    kind: evidence
+
+implementations:
+  - country: Ukraine
+    year_start: 2015
+    status: operating
+    outcome_summary: >
+      ProZorro: full-cycle e-procurement with open data, hybrid
+      government/civil-society monitoring (DoZorro). Documented competitive
+      savings; survived wartime stress. Key lesson: civil-society monitoring
+      layer was designed-in, not bolted on.
+    fork_path: implementations/_case-studies/ukraine-prozorro.md
+  - country: Colombia
+    year_start: 2011
+    status: operating
+    outcome_summary: >
+      SECOP + open contracting data; strong on disclosure, weaker on
+      enforcement follow-through — illustrates the disclosure-without-teeth
+      failure mode partially mitigated by later reforms.
+  - country: Nigeria
+    subnational: Kaduna State
+    year_start: 2017
+    status: partial
+    outcome_summary: >
+      Subnational OCDS adoption via Open Contracting Partnership program;
+      demonstrated the subnational-pilot wedge in a federal system, with
+      sustainability dependent on governor-level sponsorship.
+
+failure_modes_documented: true
+
+known_opponents:
+  - >-
+    Incumbent vendors benefiting from restricted tenders (fight via procedural
+    delay and capacity-doubt narratives)
+  - >-
+    Line-agency procurement officers whose discretion monetizes (fight via
+    malicious compliance: publish late, publish garbage)
+  - >-
+    Political financiers repaid through contract awards (fight at the
+    legislative stage; module's sequencing anticipates this)
+
+reform_window_fit:
+  - new-administration
+  - corruption-scandal
+  - fiscal-crisis
+  - donor-program
+  - subnational-pilot
+
+maintainers:
+  - handle: "@example-practitioner"
+    role: practitioner
+    implemented_in: [UA]
+  - handle: "@example-drafter"
+    role: legal-drafter
+
+related_modules:
+  - beneficial-ownership-registry
+  - audit-institution-independence
+  - open-budget-portal
+
+tags: [ocds, e-procurement, anti-corruption, open-data, pci-adjacent-controls]

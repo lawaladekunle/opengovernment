@@ -1,0 +1,29 @@
+# Machine-readable index of all modules. CI regenerates the summary table
+# in the root README from this file.
+modules:
+  - id: procurement-transparency
+    domain: public-finance
+    maturity: incubating
+    evidence_grade: B
+    path: modules/public-finance/procurement-transparency
+  # Wedge modules — proposals open, structure stubbed:
+  - id: digital-public-infrastructure-stack
+    domain: digital-public-infrastructure
+    maturity: draft
+    evidence_grade: B
+    path: modules/digital-public-infrastructure/dpi-stack
+  - id: beneficial-ownership-registry
+    domain: anti-corruption
+    maturity: draft
+    evidence_grade: B
+    path: modules/anti-corruption/beneficial-ownership-registry
+  - id: local-government-finance
+    domain: public-finance
+    maturity: draft
+    evidence_grade: C
+    path: modules/public-finance/local-government-finance
+  - id: audit-institution-independence
+    domain: justice-rule-of-law
+    maturity: draft
+    evidence_grade: B
+    path: modules/justice-rule-of-law/audit-institution-independence
